@@ -37,6 +37,7 @@ I care about understanding *why* a solution works — not just making it run —
 | [**Kiosk System**](https://github.com/MohammadMakhoul/Kiosk-Project) | Ticket & queue management kiosk built on stacks, queues and linked lists | C++ · Data Structures |
 | [**Dot Rush**](https://github.com/MohammadMakhoul/Dot-Rush) | My first game — 30 seconds to hit a moving, shape-shifting target | Unity · C# |
 | [**Anjiz · أنجِز**](https://njiz-sf-h-hbw-t--mmakhoul274.replit.app) | Arabic RTL, mobile-first landing page helping students finish the courses they start | HTML · CSS |
+| [**WEEB**](https://mohammadmakhoul.github.io/WeeB/) | Responsive travel landing page — [live demo](https://mohammadmakhoul.github.io/WeeB/) · [code](https://github.com/MohammadMakhoul/WeeB) | HTML · CSS · JavaScript |
 | [**ATM System**](https://github.com/MohammadMakhoul/Atm-system-cpp) | Console ATM: login, balance, withdraw and deposit | C++ |
 | [**Caesar Cipher**](https://github.com/MohammadMakhoul/caesar-cipher-Csharp-Desktop) | Encryption tool as a C# desktop app — also in [Python](https://github.com/MohammadMakhoul/caesar-cipher-python) | C# · Python |
 
