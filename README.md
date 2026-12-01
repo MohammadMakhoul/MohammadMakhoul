@@ -63,15 +63,6 @@ I care about understanding *why* a solution works — not just making it run —
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohammadMakhoul&show_icons=true&hide_border=true&bg_color=0B1028&title_color=E2B85C&icon_color=B79CF0&text_color=D9D2EC" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadMakhoul&layout=compact&hide_border=true&bg_color=0B1028&title_color=E2B85C&text_color=D9D2EC" height="160" alt="Top languages" />
-</p>
-
----
-
 ### 🌙 بالعربي
 
 <div dir="rtl">
