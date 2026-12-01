@@ -45,11 +45,12 @@ I care about understanding *why* a solution works — not just making it run —
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,python,html,css&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,python&theme=dark" alt="C#, .NET, C++, Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,visualstudio,vscode,unity&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=ts,angular,tailwind,html,css&theme=dark" alt="TypeScript, Angular, Tailwind, HTML, CSS" />
   <br/>
-  <sub>Learning next: <img src="https://skillicons.dev/icons?i=angular&theme=dark" height="22" alt="Angular" align="center" /></sub>
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,unity&theme=dark" alt="Git, GitHub, Visual Studio, VS Code, Unity" />
 </p>
 
 ---
@@ -67,7 +68,7 @@ I care about understanding *why* a solution works — not just making it run —
 
 <div dir="rtl">
 
-أهلًا، أنا محمد مكحول — طالب سنة رابعة نظم معلومات حاسوبية في جامعة الطفيلة التقنية، ومطوّر <code>.NET</code> مبتدئ. بتعلّم من خلال البناء، وهدفي أوصل لـ <code>Full-Stack</code>. بشارك اللي بتعلّمه عن هياكل البيانات وقواعد البيانات على LinkedIn بالعربي وبطريقة بسيطة.
+أهلًا، أنا محمد مخول — طالب سنة رابعة نظم معلومات حاسوبية في جامعة الطفيلة التقنية، ومطوّر <code>.NET</code> مبتدئ. بتعلّم من خلال البناء، وهدفي أوصل لـ <code>Full-Stack</code>. بشارك اللي بتعلّمه عن هياكل البيانات وقواعد البيانات على LinkedIn بالعربي وبطريقة بسيطة.
 
 </div>
 
