@@ -6,7 +6,7 @@
 
 Computer Information Systems student at Tafila Technical University, Jordan — building backend systems with .NET and growing toward full-stack.
 
-<a href="https://www.linkedin.com/in/mohammad-makhoul/"><img src="https://img.shields.io/badge/LinkedIn-mohammad--makhoul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mohammad-makhoul/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-mohammad--makhoul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mohammadimakhoul@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadimakhoul%40gmail.com-E2B85C?style=for-the-badge&logo=gmail&logoColor=1B1530" alt="Email" /></a>
 
 </div>
@@ -69,7 +69,7 @@ I care about understanding *why* a solution works — not just making it run —
 
 <div dir="rtl">
 
-أهلًا، أنا محمد مخول — طالب سنة رابعة نظم معلومات حاسوبية في جامعة الطفيلة التقنية، ومطوّر <code>.NET</code> مبتدئ. بتعلّم من خلال البناء، وهدفي أوصل لـ <code>Full-Stack</code>. بشارك اللي بتعلّمه عن هياكل البيانات وقواعد البيانات على LinkedIn بالعربي وبطريقة بسيطة.
+أهلًا، أنا محمد مكحول — طالب سنة رابعة نظم معلومات حاسوبية في جامعة الطفيلة التقنية، ومطوّر <code>.NET</code> . بتعلّم من خلال البناء، وهدفي أوصل لـ <code>Full-Stack</code>. بشارك اللي بتعلّمه عن هياكل البيانات وقواعد البيانات على LinkedIn بالعربي وبطريقة بسيطة.
 
 </div>
 
